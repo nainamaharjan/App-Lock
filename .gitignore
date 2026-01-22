@@ -1,0 +1,32 @@
+# Xcode user state and workspace data
+project.xcworkspace/xcuserdata/
+*.xcuserstate
+
+# Derived data and build products
+DerivedData/
+build/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# General macOS files
+.DS_Store
+
+# User-specific settings
+*.xcuserdatad/
+
+# Ignore the specific file mentioned
+project.xcworkspace/xcuserdata/rajanmaharjan.xcuserdatad/UserInterfaceState.xcuserstate
